@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Growth System | B2B Client Acquisition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: '#0F172A', // Slate 900
+                        accent: '#3B82F6', // Blue 500
+                        success: '#10B981', // Emerald 500
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0F172A; color: #F8FAFC; }
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glow-text {
+            text-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+        }
+        /* Smooth Scroll */
+        html { scroll-behavior: smooth; }
+        
+        /* Utility for the VSL Placeholder */
+        .vsl-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 */
+            height: 0;
+            overflow: hidden;
+            background: #000;
+            border-radius: 0.5rem;
+            border: 1px solid #334155;
+        }
+        .vsl-container iframe, .vsl-placeholder {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-accent selection:text-white">
+
+    <nav class="fixed w-full z-50 glass-panel border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-bold text-xl tracking-tighter">AGENCY<span class="text-accent">OS</span></div>
+            <a href="#audit" class="bg-white text-brand px-5 py-2 rounded font-bold text-sm hover:bg-gray-200 transition">Book Strategy</a>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-20 px-6 text-center max-w-4xl mx-auto">
+        <div class="inline-block px-3 py-1 mb-6 text-xs font-semibold tracking-wider text-accent uppercase bg-blue-900/30 rounded-full border border-blue-800">
+            For Agencies & B2B Service Providers
+        </div>
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-8 leading-tight">
+            We Scale You to <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400 glow-text">20 Clients/Month</span> Using AI.
+        </h1>
+        <p class="text-xl text-slate-400 mb-10 max-w-2xl mx-auto">
+            Stop relying on luck. We install a predictable <strong>Inbound + Outbound Infrastructure</strong> into your business. No fluff. Just pipeline.
+        </p>
+        
+        <div class="vsl-container mb-12 shadow-2xl shadow-blue-900/20">
+            <div class="vsl-placeholder flex flex-col items-center justify-center text-slate-500">
+                <svg class="w-16 h-16 text-white opacity-80 mb-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"/></svg>
+                <p class="font-mono text-sm">[ VSL: HOW THE SYSTEM WORKS ]</p>
+                <p class="text-xs text-slate-600 mt-2">Insert Loom/YouTube Embed Here</p>
+            </div>
+        </div>
+
+        <a href="#audit" class="bg-accent hover:bg-blue-600 text-white text-lg font-bold py-4 px-8 rounded shadow-[0_0_20px_rgba(59,130,246,0.5)] transition transform hover:-translate-y-1">
+            Install The System
+        </a>
+    </header>
+
+    <section class="py-20 bg-slate-900/50 border-y border-white/5">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">The "Smart Work" Protocol</h2>
+                <p class="text-slate-400">We don't work hard. We leverage systems.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-panel p-8 rounded-xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 font-black text-6xl group-hover:opacity-20 transition">01</div>
+                    <h3 class="text-xl font-bold text-white mb-3">AI Content Engine</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        We deploy an automated content framework that positions you as the authority. Inbound leads are pre-sold before they even book.
+                    </p>
+                </div>
+                <div class="glass-panel p-8 rounded-xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 font-black text-6xl group-hover:opacity-20 transition">02</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Smart Outbound</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        No spam. We use data enrichment to identify high-intent buyers and initiate conversations using personalized, AI-assisted outreach.
+                    </p>
+                </div>
+                <div class="glass-panel p-8 rounded-xl relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 font-black text-6xl group-hover:opacity-20 transition">03</div>
+                    <h3 class="text-xl font-bold text-white mb-3">The Conversion Funnel</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Traffic is useless without conversion. We build the VSL assets and landing page logic that turns attention into revenue.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="audit" class="py-24 px-6">
+        <div class="max-w-2xl mx-auto glass-panel p-10 rounded-2xl border border-white/10 shadow-2xl">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-bold text-white">Apply for Access</h2>
+                <p class="text-slate-400 text-sm mt-2">We only work with businesses ready to scale. Serious inquiries only.</p>
+            </div>
+
+            <form id="leadForm" class="space-y-6">
+                <div>
+                    <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Business Name</label>
+                    <input type="text" required class="w-full bg-slate-900 border border-slate-700 text-white rounded p-3 focus:outline-none focus:border-accent transition" placeholder="Your Agency">
+                </div>
+                
+                <div>
+                    <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Current Monthly Revenue</label>
+                    <select id="revenue" class="w-full bg-slate-900 border border-slate-700 text-white rounded p-3 focus:outline-none focus:border-accent transition">
+                        <option value="0-5k">$0 - $5k (Too Early)</option>
+                        <option value="5k-20k">$5k - $20k (Good Fit)</option>
+                        <option value="20k-100k">$20k - $100k (Ideal)</option>
+                        <option value="100k+">$100k+ (Scale)</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Biggest Bottleneck?</label>
+                    <div class="grid grid-cols-2 gap-4">
+                        <label class="border border-slate-700 rounded p-3 cursor-pointer hover:bg-slate-800 transition flex items-center gap-2">
+                            <input type="radio" name="bottleneck" value="leads" class="accent-accent">
+                            <span class="text-sm text-slate-300">Not enough leads</span>
+                        </label>
+                        <label class="border border-slate-700 rounded p-3 cursor-pointer hover:bg-slate-800 transition flex items-center gap-2">
+                            <input type="radio" name="bottleneck" value="closing" class="accent-accent">
+                            <span class="text-sm text-slate-300">Can't close deals</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Email Address</label>
+                    <input type="email" required class="w-full bg-slate-900 border border-slate-700 text-white rounded p-3 focus:outline-none focus:border-accent transition" placeholder="ceo@yourdomain.com">
+                </div>
+
+                <button type="submit" class="w-full bg-white text-brand font-bold text-lg py-4 rounded hover:bg-gray-200 transition">
+                    Submit Application
+                </button>
+            </form>
+            
+            <div id="successMsg" class="hidden text-center py-10">
+                <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-green-900/50 text-green-400 mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-white">Application Received.</h3>
+                <p class="text-slate-400 mt-2 text-sm">Our AI is reviewing your data. If qualified, you will receive a calendar link shortly.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 text-center text-slate-600 text-xs border-t border-white/5">
+        <p>&copy; 2024 AgencyOS. All Systems Go.</p>
+    </footer>
+
+    <script>
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // "Smart Worker" Logic: 
+            // In a real scenario, this sends data to a webhook (Zapier/Make).
+            // Here, we simulate the qualification process.
+            
+            const btn = this.querySelector('button');
+            const originalText = btn.innerText;
+            
+            btn.innerText = "Analyzing...";
+            btn.disabled = true;
+            btn.classList.add('opacity-75', 'cursor-not-allowed');
+
+            setTimeout(() => {
+                const revenue = document.getElementById('revenue').value;
+                
+                // Simple Logic: If they are making $0-5k, usually we might redirect to a lower tier product.
+                // But for this demo, we just show success.
+                
+                this.style.display = 'none';
+                document.getElementById('successMsg').classList.remove('hidden');
+                
+                // Optional: Log to console to show "System" working
+                console.log("Lead Captured. Qualification: " + revenue);
+                console.log("Triggering automated email sequence...");
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
